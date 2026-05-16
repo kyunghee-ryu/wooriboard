@@ -1,0 +1,6 @@
+name: bq
+type: bigquery
+options:
+  project_id: bundangwoori-492711
+  authenticator: service-account
+  keyFilename: keyfile.json

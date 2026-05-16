@@ -1,0 +1,1 @@
+{"queries":[{"id":"sunday_by_dept","compiledQueryString":"select event_date,  series_group,  total_value from bq.sunday_service \nwhere series_group is not null","inputQueryString":"select event_date,  series_group,  total_value from bq.sunday_service \nwhere series_group is not null","compiled":false,"inline":true}]}

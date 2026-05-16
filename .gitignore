@@ -1,6 +1,6 @@
 .evidence/template
 .svelte-kit
-build
+#build
 node_modules
 .DS_Store
 static/data
